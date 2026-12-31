@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+.tmp-*
+.env
+.credentials.yaml
+*.b64.txt
